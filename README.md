@@ -19,6 +19,5 @@ To become a Cloud & Network Engineer while building AI-powered solutions.
 
 📫 Connect with me
 
-LinkedIn:
-Portfolio:
-Email:
+LinkedIn:https://www.linkedin.com/in/harish-kumar-591a34297?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+Email:dhanoohari007@gmail.com
