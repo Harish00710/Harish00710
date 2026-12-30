@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title">
+  <title id="title">Harish Kumar — a telecom tower broadcasting over a signal trace</title>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#081427"/><stop offset="1" stop-color="#103b50"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#87f7ef" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1080" height="250" rx="20" fill="url(#sky)"/>
+  <rect width="1080" height="250" rx="20" fill="url(#grid)"/>
+  <text x="54" y="75" fill="#62efda" font-family="monospace" font-size="21" letter-spacing="4">NETWORKS / CLOUD / AI</text>
+  <text x="50" y="157" fill="#f4fbff" font-family="Arial,sans-serif" font-weight="700" font-size="74">Harish Kumar</text>
+  <g fill="none" stroke="#62efda" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3" d="M54 205H482l12-8 12 16 16-36 16 56 18-94 18 86 16-44 14 32 14-8H812M892 205h42l10-12 12 28 14-51 13 48 10-13h35"/>
+    <path stroke-width="6" d="M830 63a34 34 0 0 0 0 52m44-52a34 34 0 0 1 0 52M811 44a61 61 0 0 0 0 90m82-90a61 61 0 0 1 0 90M792 25a88 88 0 0 0 0 128m120-128a88 88 0 0 1 0 128"/>
+    <path stroke="#edfaff" stroke-width="5" d="M812 205h80m-68 0 28-116 28 116m-49-29 34-32h-26l34 32z"/>
+  </g>
+  <circle cx="852" cy="89" r="18" fill="#ffbd63" opacity=".2"/><circle cx="852" cy="89" r="9" fill="#ffbd63"/>
+</svg>
